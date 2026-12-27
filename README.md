@@ -12,7 +12,7 @@ Do more people watch when the game is close?
 27 Super Bowls, 2000 to 2026. Scores from [nflverse](https://github.com/nflverse/nfldata), viewers and advert prices from [Wikipedia](https://en.wikipedia.org/wiki/Super_Bowl_television_ratings) (CC BY-SA 4.0).
 
 ## 3. Tools
-R, dplyr, ggplot2
+Python, pandas, SciPy, Matplotlib
 
 ## 4. What I did
 - Joined the scores with the viewers by year.
@@ -43,6 +43,10 @@ R, dplyr, ggplot2
 - The way viewers are counted changed over the years, and prices are not corrected for inflation.
 
 ## 8. How to run it
-Open `close_super_bowls.ipynb` in Jupyter with the R kernel, or in Kaggle or Google Colab (choose the R runtime), and run all cells. It needs the packages ggplot2, dplyr, readr and tidyr.
+```
+pip install -r requirements.txt
+jupyter notebook close_super_bowls.ipynb
+```
+Then choose Run All. It also works in Google Colab.
 
 Credit: project idea from [DataCamp](https://www.datacamp.com/blog/data-analytics-projects-all-levels).
